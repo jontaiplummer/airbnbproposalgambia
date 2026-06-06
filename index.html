@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The White House No.1, Brufut — Solari Living Management Proposal</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy: #002756;
+    --teal: #17d6bd;
+    --teal-pale: #e8faf8;
+    --navy-light: #0a3d7a;
+    --black: #001a3a;
+    --charcoal: #002756;
+    --mid: #2a4a6b;
+    --muted: #6b8aaa;
+    --offwhite: #fafafa;
+    --warm-grey: #f0f4f8;
+    --border: #d0dce8;
+    --white: #FFFFFF;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--offwhite);
+    color: var(--charcoal);
+    overflow-x: hidden;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1.25rem 3rem;
+    background: rgba(250,250,250,0.96);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.15rem; font-weight: 400; letter-spacing: 0.06em;
+    color: var(--navy); text-decoration: none;
+  }
+  .nav-links { display: flex; gap: 2rem; list-style: none; }
+  .nav-links a {
+    font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--mid); text-decoration: none; font-weight: 500;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--teal); }
+  .nav-badge {
+    font-size: 0.65rem; letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--navy); border: 1px solid var(--teal-pale);
+    padding: 0.3rem 0.8rem; border-radius: 2rem;
+    background: var(--teal-pale);
+  }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    background: var(--navy);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; padding: 8rem 2rem 5rem;
+    position: relative;
+  }
+  .hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background-image:
+      radial-gradient(ellipse 50% 35% at 50% 55%, rgba(23,214,189,0.08) 0%, transparent 70%),
+      repeating-linear-gradient(0deg, transparent, transparent 100px, rgba(23,214,189,0.03) 100px, rgba(23,214,189,0.03) 101px),
+      repeating-linear-gradient(90deg, transparent, transparent 100px, rgba(23,214,189,0.03) 100px, rgba(23,214,189,0.03) 101px);
+  }
+  .hero-eyebrow {
+    font-size: 0.68rem; letter-spacing: 0.35em; text-transform: uppercase;
+    color: var(--teal); margin-bottom: 2rem; position: relative;
+    display: flex; align-items: center; gap: 1rem;
+  }
+  .hero-eyebrow::before, .hero-eyebrow::after {
+    content: ''; width: 36px; height: 1px; background: var(--teal); opacity: 0.5;
+  }
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(3.2rem, 8vw, 6.5rem);
+    font-weight: 300; line-height: 1.05;
+    color: var(--white); position: relative;
+  }
+  .hero h1 em { font-style: italic; color: var(--teal); }
+  .hero-sub {
+    font-size: 0.95rem; color: rgba(250,248,245,0.5);
+    margin-top: 1.5rem; letter-spacing: 0.03em; position: relative;
+    max-width: 500px;
+  }
+  .hero-income {
+    margin-top: 4rem; position: relative;
+    border: 1px solid rgba(23,214,189,0.35);
+    border-radius: 3px;
+    padding: 2.5rem 4rem;
+    display: inline-block;
+    background: rgba(23,214,189,0.06);
+  }
+  .hero-income-label {
+    font-size: 0.65rem; letter-spacing: 0.25em; text-transform: uppercase;
+    color: var(--teal); margin-bottom: 0.75rem;
+  }
+  .hero-income-value {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 300; color: var(--offwhite); line-height: 1;
+  }
+  .hero-income-note {
+    font-size: 0.72rem; color: rgba(250,248,245,0.4);
+    margin-top: 0.5rem; letter-spacing: 0.04em;
+  }
+  .hero-income-caveat {
+    font-size: 0.7rem; color: var(--teal); opacity: 0.8;
+    margin-top: 0.4rem;
+  }
+  .hero-stats {
+    display: flex; gap: 3rem; margin-top: 3rem; position: relative;
+    flex-wrap: wrap; justify-content: center;
+  }
+  .hero-stat { text-align: center; }
+  .hero-stat-val {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.75rem; font-weight: 400; color: var(--teal);
+  }
+  .hero-stat-label {
+    font-size: 0.62rem; letter-spacing: 0.15em; text-transform: uppercase;
+    color: rgba(250,248,245,0.4); margin-top: 0.25rem;
+  }
+  .scroll-cue {
+    font-size: 0.62rem; letter-spacing: 0.2em; text-transform: uppercase;
+    color: rgba(23,214,189,0.6);
+    display: flex; flex-direction: column; align-items: center; gap: 0.5rem;
+    margin-top: 3rem;
+  }
+  .scroll-line {
+    width: 1px; height: 36px;
+    background: linear-gradient(to bottom, rgba(23,214,189,0.5), transparent);
+    animation: scrollPulse 2s ease-in-out infinite;
+  }
+  @keyframes scrollPulse { 0%,100%{opacity:0.3} 50%{opacity:1} }
+
+  /* SECTIONS */
+  section { padding: 7rem 2rem; }
+  .container { max-width: 1000px; margin: 0 auto; }
+  .section-number {
+    font-size: 0.64rem; letter-spacing: 0.28em; text-transform: uppercase;
+    color: var(--teal); margin-bottom: 1rem;
+    display: flex; align-items: center; gap: 0.75rem;
+  }
+  .section-number::after { content:''; flex:1; height:1px; background:rgba(23,214,189,0.15); }
+  h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    font-weight: 300; line-height: 1.15; color: var(--charcoal);
+  }
+  h2 em { font-style: italic; color: var(--teal); }
+  .lead {
+    font-size: 1rem; line-height: 1.85; color: var(--mid);
+    max-width: 680px; margin-top: 1.5rem;
+  }
+
+  /* SUMMARY */
+  .summary-bg { background: var(--white); }
+  .data-note {
+    margin-top: 2rem; padding: 1.25rem 1.5rem;
+    border-left: 3px solid var(--teal);
+    background: var(--teal-pale); border-radius: 0 3px 3px 0;
+    font-size: 0.85rem; color: var(--navy); line-height: 1.6;
+  }
+  .summary-quote {
+    margin-top: 3rem; padding: 2.5rem;
+    border-left: 3px solid var(--teal);
+    background: var(--warm-grey);
+  }
+  .summary-quote p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.35rem; font-weight: 300; font-style: italic;
+    line-height: 1.65; color: var(--navy);
+  }
+  .summary-quote cite {
+    display: block; margin-top: 1rem;
+    font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--muted); font-style: normal;
+  }
+  .kpi-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 1px; background: var(--border);
+    border: 1px solid var(--border);
+    margin-top: 3rem; border-radius: 3px; overflow: hidden;
+  }
+  .kpi { background: var(--white); padding: 1.75rem 1.5rem; text-align: center; }
+  .kpi-val {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem; font-weight: 400; color: var(--navy);
+  }
+  .kpi-label {
+    font-size: 0.67rem; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--muted); margin-top: 0.4rem;
+  }
+  .kpi-note { font-size: 0.7rem; color: var(--teal); margin-top: 0.2rem; }
+
+  /* MARKET */
+  .market-bg { background: var(--navy); color: var(--offwhite); }
+  .market-bg h2 { color: var(--offwhite); }
+  .market-bg h2 em { color: var(--teal); }
+  .market-bg .section-number { color: var(--teal); }
+  .market-bg .section-number::after { background: rgba(23,214,189,0.2); }
+  .market-bg .lead { color: rgba(250,248,245,0.6); }
+  .market-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 1.5rem; margin-top: 3rem;
+  }
+  .market-card {
+    border: 1px solid rgba(255,255,255,0.08);
+    padding: 2rem; border-radius: 3px;
+    background: rgba(255,255,255,0.04);
+  }
+  .market-card-val {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.2rem; font-weight: 400; color: var(--teal);
+  }
+  .market-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem; font-weight: 400; color: var(--offwhite);
+    margin: 0.75rem 0 0.5rem;
+  }
+  .market-card p { font-size: 0.855rem; line-height: 1.75; color: rgba(250,248,245,0.55); }
+  .market-table { margin-top: 3rem; width: 100%; border-collapse: collapse; }
+  .market-table th {
+    font-size: 0.63rem; letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--teal); padding: 0.75rem 1rem; text-align: left;
+    border-bottom: 1px solid rgba(23,214,189,0.2);
+  }
+  .market-table td {
+    padding: 1rem; font-size: 0.855rem; color: rgba(250,248,245,0.75);
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+  }
+  .market-table tr:last-child td { border-bottom: none; }
+  .tag-top {
+    background: rgba(23,214,189,0.15); color: var(--teal);
+    padding: 0.2rem 0.7rem; border-radius: 2rem; font-size: 0.68rem;
+    border: 1px solid rgba(23,214,189,0.25);
+  }
+  .tag-comp {
+    background: rgba(255,255,255,0.06); color: rgba(250,248,245,0.4);
+    padding: 0.2rem 0.7rem; border-radius: 2rem; font-size: 0.68rem;
+  }
+
+  /* REVENUE */
+  .revenue-bg { background: var(--warm-grey); }
+  .revenue-context {
+    margin-top: 2rem; padding: 1.25rem 1.5rem;
+    border-left: 3px solid var(--teal);
+    background: var(--white); border-radius: 0 3px 3px 0;
+    font-size: 0.855rem; color: var(--mid); line-height: 1.7;
+  }
+  .revenue-context strong { color: var(--navy); }
+  .revenue-table-wrap { overflow-x: auto; margin-top: 2rem; }
+  table.rev { width: 100%; border-collapse: collapse; font-size: 0.84rem; }
+  table.rev thead th {
+    font-size: 0.63rem; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--charcoal); padding: 0.75rem 1rem; text-align: left;
+    background: var(--border); font-weight: 500;
+  }
+  table.rev td {
+    padding: 0.9rem 1rem; border-bottom: 1px solid var(--border); color: var(--mid);
+    background: var(--white);
+  }
+  table.rev tr:last-child td {
+    background: var(--navy); color: var(--offwhite); font-weight: 500;
+    border-bottom: none;
+  }
+  .rev-highlight { color: var(--navy); font-weight: 500; }
+  .rev-note {
+    font-size: 0.72rem; color: var(--muted); margin-top: 1rem; line-height: 1.65;
+    padding: 1rem; background: var(--white); border-radius: 3px;
+    border: 1px solid var(--border);
+  }
+  .upgrade-scenario {
+    margin-top: 2rem; padding: 1.5rem;
+    background: rgba(23,214,189,0.06);
+    border: 1px solid rgba(23,214,189,0.15);
+    border-radius: 3px;
+  }
+  .upgrade-scenario h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem; color: var(--navy); margin-bottom: 0.75rem;
+  }
+  .upgrade-scenario p { font-size: 0.855rem; color: var(--mid); line-height: 1.7; }
+
+  /* SERVICE */
+  .service-bg { background: var(--white); }
+  .service-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 2rem; margin-top: 3rem;
+  }
+  .service-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.15rem; font-weight: 600; color: var(--navy); margin-bottom: 0.5rem;
+    margin-top: 0.75rem;
+  }
+  .service-card p { font-size: 0.855rem; line-height: 1.8; color: var(--mid); }
+  .service-icon {
+    width: 40px; height: 40px; border-radius: 50%;
+    background: var(--teal-pale); display: flex; align-items: center; justify-content: center;
+    font-size: 1.1rem;
+  }
+
+  /* UPGRADES */
+  .upgrades-bg { background: var(--navy); }
+  .upgrades-bg h2 { color: var(--offwhite); }
+  .upgrades-bg h2 em { color: var(--teal); }
+  .upgrades-bg .section-number { color: var(--teal); }
+  .upgrades-bg .section-number::after { background: rgba(23,214,189,0.15); }
+  .upgrades-bg .lead { color: rgba(250,248,245,0.55); }
+  .upgrade-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem; margin-top: 3rem;
+  }
+  .upgrade-card {
+    border: 1px solid rgba(255,255,255,0.07);
+    border-radius: 3px; padding: 2rem;
+    background: rgba(255,255,255,0.03);
+    position: relative; overflow: hidden;
+  }
+  .upgrade-card.priority {
+    border-color: rgba(23,214,189,0.25);
+    background: rgba(196,98,45,0.04);
+  }
+  .upgrade-card.priority::before {
+    content: 'Highest Impact';
+    position: absolute; top: 1rem; right: 1rem;
+    font-size: 0.6rem; letter-spacing: 0.15em; text-transform: uppercase;
+    background: rgba(23,214,189,0.15); color: var(--teal);
+    padding: 0.2rem 0.6rem; border-radius: 2rem;
+    border: 1px solid rgba(23,214,189,0.25);
+  }
+  .upgrade-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem; color: var(--offwhite); font-weight: 400; margin: 0.75rem 0 0.5rem;
+  }
+  .upgrade-card p { font-size: 0.84rem; line-height: 1.78; color: rgba(250,248,245,0.5); }
+  .upgrade-uplift {
+    margin-top: 1.25rem; padding-top: 1.25rem;
+    border-top: 1px solid rgba(255,255,255,0.07);
+    font-size: 0.74rem; color: var(--teal); letter-spacing: 0.03em;
+  }
+  .upgrade-emoji { font-size: 1.4rem; }
+
+  /* MARKETING */
+  .marketing-bg { background: var(--warm-grey); }
+  .strategy-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 1.5rem; margin-top: 3rem;
+  }
+  .strategy-card {
+    background: var(--white); border: 1px solid var(--border);
+    border-radius: 3px; padding: 2rem;
+  }
+  .strategy-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.15rem; color: var(--navy); margin-bottom: 0.75rem; font-weight: 600;
+  }
+  .strategy-card ul { list-style: none; padding: 0; }
+  .strategy-card li {
+    font-size: 0.84rem; color: var(--mid); padding: 0.45rem 0;
+    border-bottom: 1px solid var(--warm-grey);
+    display: flex; align-items: flex-start; gap: 0.5rem; line-height: 1.5;
+  }
+  .strategy-card li:last-child { border-bottom: none; }
+  .strategy-card li::before { content: '—'; color: var(--teal); flex-shrink: 0; }
+  .channel-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 1rem; margin-top: 2rem;
+  }
+  .channel {
+    background: var(--white); border: 1px solid var(--border);
+    border-radius: 3px; padding: 1.25rem; text-align: center;
+  }
+  .channel-name { font-size: 0.82rem; font-weight: 500; color: var(--navy); }
+  .channel-pct {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.6rem; color: var(--navy); font-weight: 400; margin-top: 0.25rem;
+  }
+  .channel-note { font-size: 0.68rem; color: var(--muted); margin-top: 0.25rem; line-height: 1.4; }
+
+  /* FEES */
+  .fees-bg { background: var(--white); }
+  .fee-box {
+    border: 1px solid var(--teal-pale);
+    border-radius: 3px; padding: 3rem; text-align: center;
+    background: var(--warm-grey); max-width: 480px; margin: 3rem auto 0;
+  }
+  .fee-pct {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 5rem; font-weight: 300; color: var(--navy); line-height: 1;
+  }
+  .fee-label {
+    font-size: 0.72rem; letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--muted); margin-top: 0.5rem;
+  }
+  .fee-detail { font-size: 0.88rem; color: var(--mid); margin-top: 1.5rem; line-height: 1.75; }
+  .fee-list { list-style: none; padding: 0; text-align: left; margin-top: 2rem; }
+  .fee-list li {
+    font-size: 0.84rem; color: var(--mid); padding: 0.6rem 0;
+    border-bottom: 1px solid rgba(23,214,189,0.08);
+    display: flex; align-items: center; gap: 0.75rem;
+  }
+  .fee-list li::before { content: '✓'; color: var(--teal); font-weight: 500; }
+  .fee-list li:last-child { border-bottom: none; }
+  .onboard-steps {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 1rem; margin-top: 3rem;
+  }
+  .onboard-step { text-align: center; padding: 1.5rem 1rem; }
+  .step-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.5rem; color: var(--teal); opacity: 0.5; font-weight: 300;
+  }
+  .step-title { font-size: 0.84rem; font-weight: 500; color: var(--navy); margin-top: 0.5rem; }
+  .step-body { font-size: 0.76rem; color: var(--muted); margin-top: 0.3rem; line-height: 1.5; }
+
+  /* CTA */
+  .cta-section {
+    background: var(--navy);
+    padding: 7rem 2rem; text-align: center;
+  }
+  .cta-section h2 { color: var(--offwhite); font-size: clamp(2rem, 5vw, 3.2rem); }
+  .cta-section h2 em { color: var(--teal); }
+  .cta-section p { color: rgba(250,248,245,0.55); margin-top: 1rem; font-size: 0.95rem; max-width: 560px; margin-left: auto; margin-right: auto; }
+  .cta-btn {
+    display: inline-block; margin-top: 2.5rem;
+    background: var(--teal); color: var(--white);
+    padding: 1rem 2.5rem; border-radius: 2rem;
+    text-decoration: none; font-size: 0.84rem; font-weight: 500;
+    letter-spacing: 0.04em; transition: background 0.2s, transform 0.15s;
+  }
+  .cta-btn:hover { background: var(--teal); transform: translateY(-1px); }
+  .footer-note {
+    margin-top: 2.5rem; font-size: 0.68rem; letter-spacing: 0.07em;
+    color: rgba(23,214,189,0.35); line-height: 2;
+  }
+  .footer-note a { color: rgba(23,214,189,0.4); text-decoration: none; }
+
+  .divider { width: 36px; height: 2px; background: var(--teal); margin: 2.5rem 0; opacity: 0.35; }
+  .section-h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem; font-weight: 400; margin-bottom: 1.25rem;
+  }
+
+  @media (max-width: 700px) {
+    nav { padding: 1rem 1.25rem; }
+    .nav-links { display: none; }
+    section { padding: 5rem 1.25rem; }
+    .hero-income { padding: 2rem 1.5rem; }
+    .hero-stats { gap: 1.5rem; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-brand" href="#">Solari Living — STR Management</a>
+  <ul class="nav-links">
+    <li><a href="#summary">Summary</a></li>
+    <li><a href="#market">Market</a></li>
+    <li><a href="#revenue">Revenue</a></li>
+    <li><a href="#service">Service</a></li>
+    <li><a href="#upgrades">Upgrades</a></li>
+    <li><a href="#marketing">Marketing</a></li>
+    <li><a href="#fees">Fees</a></li>
+  </ul>
+  <span class="nav-badge">◆ Confidential Proposal</span>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-eyebrow">Premium Property Management — The Gambia</div>
+  <h1>The White House<br><em>No.1, Brufut</em></h1>
+  <p class="hero-sub">A management proposal prepared exclusively for the owner of The White House No.1, Brufut, The Gambia</p>
+
+  <div class="hero-income">
+    <div class="hero-income-label">Projected Annual Owner Income — Year 1</div>
+    <div class="hero-income-value">£6,300–£8,700</div>
+    <div class="hero-income-note">net after management fees · current spec, no pool</div>
+    <div class="hero-income-caveat">Rising to £11,000–£14,200 net with pool added</div>
+  </div>
+
+  <div class="hero-stats">
+    <div class="hero-stat">
+      <div class="hero-stat-val">£60–£75</div>
+      <div class="hero-stat-label">Peak Nightly Rate</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-val">65%</div>
+      <div class="hero-stat-label">Target Occupancy</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-val">8.8★</div>
+      <div class="hero-stat-label">Existing Guest Score</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-val">22</div>
+      <div class="hero-stat-label">Brufut Listings Total</div>
+    </div>
+  </div>
+
+  <div class="scroll-cue">
+    <span>Scroll to explore</span>
+    <div class="scroll-line"></div>
+  </div>
+</div>
+
+<!-- SUMMARY -->
+<section class="summary-bg" id="summary">
+  <div class="container">
+    <div class="section-number">01 — Executive Summary</div>
+    <h2>The Opportunity<br><em>Is Real</em></h2>
+    <p class="lead">The White House No.1 is a well-reviewed, 4-star rated villa in Brufut with a proven Booking.com score of 8.8 across 28+ reviews. It has the character, the location, and the guest satisfaction record to become the standout listing in the Brufut market. What it currently lacks is professional management, dynamic pricing, and multi-channel distribution.</p>
+
+    <div class="data-note">
+      <strong>A note on projections:</strong> All revenue figures in this proposal are grounded in live Brufut market data (AirROI, June 2026) and current comparable listings on Travelocity, Airbnb, and Booking.com. The Brufut average daily rate across all active listings is £29/night. A well-managed, well-presented villa with a strong review profile can comfortably sit 2–3x above that average — but we have kept our projections conservative and evidence-based throughout.
+    </div>
+
+    <div class="summary-quote">
+      <p>"The White House No.1 already has something most Gambian listings never build — a proven 8.8 guest score and a loyal review base. That is the hardest thing to create from scratch. Our job is to take that foundation and place it in front of the right guests, at the right price, on the right channels. The financial upside from where the property sits today is clear and achievable."</p>
+      <cite>— Jontai Plummer, Founder, Solari Living</cite>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi">
+        <div class="kpi-val">£8–£11k</div>
+        <div class="kpi-label">Projected Gross Revenue</div>
+        <div class="kpi-note">Year 1, current spec</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-val">£6.3–£8.7k</div>
+        <div class="kpi-label">Net Owner Income</div>
+        <div class="kpi-note">After 20% management fee</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-val">£60–£75</div>
+        <div class="kpi-label">Peak Nightly Rate</div>
+        <div class="kpi-note">Dec–Jan, no pool</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-val">65%</div>
+        <div class="kpi-label">Target Occupancy</div>
+        <div class="kpi-note">Blended annual Year 1</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-val">22</div>
+        <div class="kpi-label">Total Brufut Listings</div>
+        <div class="kpi-note">Very low competition</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-val">36.9%</div>
+        <div class="kpi-label">Current Market Occupancy</div>
+        <div class="kpi-note">Brufut leads Gambia</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARKET -->
+<section class="market-bg" id="market">
+  <div class="container">
+    <div class="section-number">02 — Property & Market Analysis</div>
+    <h2>Brufut:<br><em>Undersupplied & Rising</em></h2>
+    <p class="lead">The Gambia's tourism market is growing at 5.5% annually through 2029. Brufut sits in a sweet spot — close enough to the established tourist belt to attract mainstream visitors, quiet enough to attract guests who want authenticity and privacy over the Kololi strip. And with just 22 active STR listings in the entire area, competition is minimal.</p>
+
+    <div class="market-grid">
+      <div class="market-card">
+        <div class="market-card-val">22</div>
+        <h3>Active Listings in Brufut</h3>
+        <p>The entire Brufut market has just 22 short-term rental listings — compared to 155 in Sukuta and 70 in Serrekunda. Scarcity is a direct pricing advantage. A well-presented listing with strong reviews faces almost no direct competition at the premium end.</p>
+      </div>
+      <div class="market-card">
+        <div class="market-card-val">36.9%</div>
+        <h3>Brufut Leads Gambia for Occupancy</h3>
+        <p>Despite having the lowest ADR of the three tracked Gambian markets, Brufut records the highest occupancy rate — outperforming both Sukuta (33%) and Serrekunda (30%). Demand is strong. The opportunity is to capture more of it at better rates.</p>
+      </div>
+      <div class="market-card">
+        <div class="market-card-val">Oct–Apr</div>
+        <h3>Peak Tourism Season</h3>
+        <p>The Gambia's primary tourist season runs mid-October to April, driven by British, German, and Scandinavian visitors escaping winter. December and January are the highest-demand weeks of the year. May to September is low season but not empty — digital nomads, diaspora visitors, and budget travellers fill shoulder months.</p>
+      </div>
+      <div class="market-card">
+        <div class="market-card-val">8.8★</div>
+        <h3>A Proven Foundation</h3>
+        <p>The White House No.1 carries a guest score of 8.8 across 28+ Booking.com reviews — verified feedback from real guests who praised the space, the hosts, and the location. This is the hardest asset to build from scratch and the most powerful tool for commanding above-average rates.</p>
+      </div>
+    </div>
+
+    <div class="divider" style="background: rgba(23,214,189,0.25); margin-top:3rem;"></div>
+
+    <h3 class="section-h3" style="color:var(--offwhite); margin-top:2.5rem;">Why <em style="font-style:italic; color:var(--teal)">This Villa</em> Stands Apart</h3>
+    <table class="market-table">
+      <thead>
+        <tr>
+          <th>Property Type</th>
+          <th>Key Characteristics</th>
+          <th>Position</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Typical budget Brufut rental</td>
+          <td>No reviews, basic amenities, no established brand</td>
+          <td><span class="tag-comp">Competitor</span></td>
+        </tr>
+        <tr>
+          <td>Kololi strip guesthouse</td>
+          <td>High noise, no privacy, hotel feel, no kitchen</td>
+          <td><span class="tag-comp">Competitor</span></td>
+        </tr>
+        <tr>
+          <td>Bijilo 2-bed apartment</td>
+          <td>Good location, but no garden, no courtyard, no character</td>
+          <td><span class="tag-comp">Competitor</span></td>
+        </tr>
+        <tr>
+          <td><strong>The White House No.1</strong></td>
+          <td>4★ · 8.8 guest score · courtyard · garden · beauty services · airport transfers · welcome champagne · proven host</td>
+          <td><span class="tag-top">Top of Brufut Market</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- REVENUE -->
+<section class="revenue-bg" id="revenue">
+  <div class="container">
+    <div class="section-number">03 — Revenue & Yield Projections</div>
+    <h2>Honest Numbers.<br><em>Real Market Data.</em></h2>
+    <p class="lead">These projections are built from live Brufut and wider Gambia STR data — not optimistic estimates. The Brufut market ADR is £29/night across all listings. A premium, well-managed villa with strong reviews can realistically achieve 2–2.5x that. We have modelled conservatively.</p>
+
+    <div class="revenue-context">
+      <strong>What these figures are based on:</strong> Live comparable data shows a 2-bed Bijilo villa with pool and hot tub listed at £134/night in peak season; the White House Mansion (larger, Brusubi) at £69–£70/night in shoulder season; and the Brufut market average at £29/night across all properties. The White House No.1 sits above the market average given its reviews and amenities, but below pool-equipped villas. These projections reflect that positioning accurately.
+    </div>
+
+    <div class="revenue-table-wrap">
+      <table class="rev">
+        <thead>
+          <tr>
+            <th>Season</th>
+            <th>Period</th>
+            <th>Nights Avail.</th>
+            <th>Occupancy</th>
+            <th>Avg. Nightly Rate</th>
+            <th>Gross Revenue</th>
+            <th>Mgmt Fee (20%)</th>
+            <th>Net to Owner</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Peak High Season</td>
+            <td>Dec – Jan</td>
+            <td>62</td>
+            <td>85%</td>
+            <td class="rev-highlight">£67</td>
+            <td>£3,531</td>
+            <td>£706</td>
+            <td class="rev-highlight">£2,825</td>
+          </tr>
+          <tr>
+            <td>Strong Season</td>
+            <td>Nov, Feb – Mar</td>
+            <td>90</td>
+            <td>70%</td>
+            <td class="rev-highlight">£51</td>
+            <td>£3,235</td>
+            <td>£647</td>
+            <td class="rev-highlight">£2,588</td>
+          </tr>
+          <tr>
+            <td>Shoulder Season</td>
+            <td>Oct, Apr</td>
+            <td>61</td>
+            <td>55%</td>
+            <td class="rev-highlight">£38</td>
+            <td>£1,272</td>
+            <td>£254</td>
+            <td class="rev-highlight">£1,018</td>
+          </tr>
+          <tr>
+            <td>Low Season</td>
+            <td>May – Sep</td>
+            <td>153</td>
+            <td>30%</td>
+            <td class="rev-highlight">£24</td>
+            <td>£1,088</td>
+            <td>£217</td>
+            <td class="rev-highlight">£871</td>
+          </tr>
+          <tr>
+            <td><strong>ANNUAL TOTAL</strong></td>
+            <td></td>
+            <td><strong>366</strong></td>
+            <td><strong>~60% blended</strong></td>
+            <td></td>
+            <td><strong>£9,126</strong></td>
+            <td><strong>£1,825</strong></td>
+            <td><strong>£7,301</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="rev-note">Projections based on live Brufut market data (AirROI June 2026) and comparable listings on Travelocity and Airbnb. Year 1 accounts for a ramp-up period of 60–90 days while Airbnb review velocity builds. Year 2 target is materially higher as the listing establishes Superhost status and grows direct bookings. All figures are in GBP — the currency used across Gambian STR platforms.</p>
+
+    <div class="upgrade-scenario">
+      <h4>With a Private Pool Added — Year 2 Projection</h4>
+      <p>A comparable 2-bed Bijilo villa with pool and hot tub currently lists at <strong>£134/night</strong> in peak season on Travelocity. Adding a plunge pool to The White House No.1 would allow peak rates of <strong>£95–£118/night</strong> and shoulder rates of <strong>£63–£79/night</strong>, with a material boost to low-season occupancy from guests filtering by pool availability. Our modelling places the net owner income in this scenario at <strong>£11,000–£14,200/year</strong> — a return that makes the pool investment pay back within 2–3 seasons.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE -->
+<section class="service-bg" id="service">
+  <div class="container">
+    <div class="section-number">04 — Our Management Service</div>
+    <h2>Fully Hands-Off.<br><em>Entirely Yours.</em></h2>
+    <p class="lead">From the moment you sign, we take complete ownership of every aspect of the operation. Your only responsibility is collecting your monthly income statement.</p>
+
+    <div class="service-grid">
+      <div class="service-card">
+        <div class="service-icon">📸</div>
+        <h3>Premium Listing Creation</h3>
+        <p>We commission a professional photographer to capture The White House No.1 at its best — golden hour garden shots, the inner courtyard, the terrace, and styled interiors. Every headline and description crafted to convert high-intent browsers into bookings.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📊</div>
+        <h3>Dynamic Pricing Engine</h3>
+        <p>Using PriceLabs and our own Gambia-specific dataset, we adjust rates daily based on demand signals, UK and European travel calendars, Gambian public holidays, and competitor inventory. No flat-rate pricing that leaves money on the table.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">💬</div>
+        <h3>24/7 Guest Communications</h3>
+        <p>From initial enquiry to post-departure review, every guest touchpoint is handled by our team. Response times under 30 minutes, proactive upselling of airport transfers, beauty services, and breakfast included as standard.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🏠</div>
+        <h3>Check-In / Check-Out Management</h3>
+        <p>Seamless arrival process with personal welcome for all guests. Detailed departure checklists, damage documentation, and a thorough property condition report after every stay feeding directly into your owner dashboard.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">✨</div>
+        <h3>Housekeeping & Linen Standards</h3>
+        <p>Our dedicated housekeeping team services the property between every stay. Hotel-grade linen, professional cleaning products, and a quality assurance check before every new arrival. The champagne and fruit welcome is always replenished.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🔧</div>
+        <h3>Maintenance Coordination</h3>
+        <p>A network of vetted local tradespeople for reactive and planned maintenance. We handle every call and every approval below an agreed threshold without disturbing you. Regular property inspections keep standards consistent year-round.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🛡️</div>
+        <h3>Damage Protection & Deposits</h3>
+        <p>A security deposit policy on all bookings, guest ID verification, and timestamped photography before and after every stay. Any damage claims are pursued by us — you are not involved at any point in that process.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📈</div>
+        <h3>Owner Reporting Dashboard</h3>
+        <p>Monthly performance reports to your inbox: occupancy, revenue by channel, average nightly rate, review scores, and year-on-year comparison. Real-time access to your owner portal 24/7. Complete transparency, zero guesswork.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- UPGRADES -->
+<section class="upgrades-bg" id="upgrades">
+  <div class="container">
+    <div class="section-number">06 — Revenue-Enhancing Recommendations</div>
+    <h2>Unlock the<br><em>Next Level</em></h2>
+    <p class="lead">The White House No.1 has excellent bones — a 4-star rating, a beautiful courtyard, a garden, and a proven guest score that most new listings never achieve. These targeted investments are the clearest path to materially higher nightly rates and occupancy, each with a defined return.</p>
+
+    <div class="upgrade-grid">
+      <div class="upgrade-card priority">
+        <div class="upgrade-emoji">🏊</div>
+        <h3>Private Plunge Pool</h3>
+        <p>This is the single highest-ROI addition in the Gambian villa market. Live data confirms a 2-bed Bijilo villa with pool commands £134/night in peak season — versus £60–£75 for an equivalent pool-less property. Guests actively filter by pool, particularly from May to September when pool-equipped properties maintain bookings while others sit empty. The courtyard space at The White House No.1 is well suited to this addition.</p>
+        <div class="upgrade-uplift">Rate uplift: +£39–£63/night peak · Low season occupancy: +20–25%</div>
+      </div>
+      <div class="upgrade-card priority">
+        <div class="upgrade-emoji">❄️</div>
+        <h3>Air Conditioning — All Rooms</h3>
+        <p>Full AC across every bedroom is a non-negotiable filter for most guests booking May to September. Without it, the property is essentially unavailable to the mainstream market during the five low-season months. Installing full AC coverage unlocks year-round revenue and allows us to maintain respectable rates even during the summer months rather than discounting to near nothing.</p>
+        <div class="upgrade-uplift">Low season rate uplift: +£16–£28/night · Unlocks 5 months of bookings</div>
+      </div>
+      <div class="upgrade-card">
+        <div class="upgrade-emoji">🌿</div>
+        <h3>Garden & Terrace Upgrade</h3>
+        <p>Landscaping the outdoor spaces — shaded dining area, outdoor lounge furniture, string lighting for evenings — creates the photography that drives listing click-through rates and gives the property a distinct identity. Outdoor living is the Gambia's primary lifestyle draw and the most-searched feature in listing imagery. This is a low-cost, high-visibility improvement.</p>
+        <div class="upgrade-uplift">Rate uplift: +£8–£16/night · Directly improves listing CTR and photography</div>
+      </div>
+      <div class="upgrade-card">
+        <div class="upgrade-emoji">🍳</div>
+        <h3>Formalise the Private Chef Add-On</h3>
+        <p>A formal partnership with a local Gambian chef for in-villa dining — available to book at time of reservation. Gambian and international menus served in the garden or on the terrace. Revenue share model — zero operational cost to the owner. Transforms a standard villa stay into a full cultural experience and materially strengthens 5-star review likelihood.</p>
+        <div class="upgrade-uplift">Add-on revenue: +£47–£118/booking · Improves review scores</div>
+      </div>
+      <div class="upgrade-card">
+        <div class="upgrade-emoji">🧖</div>
+        <h3>Formalise In-Villa Beauty & Wellness</h3>
+        <p>The property already lists beauty services as an amenity. We formalise this into a bookable in-villa wellness menu — massage, braiding, and beauty treatments delivered by local practitioners — presented as a curated service at the time of booking. This is a meaningful differentiator in the Gambian market and targets the female-led group and couples segment directly.</p>
+        <div class="upgrade-uplift">Add-on revenue: +£32–£95/booking · Unique market differentiator</div>
+      </div>
+      <div class="upgrade-card">
+        <div class="upgrade-emoji">🚗</div>
+        <h3>Formalise Airport Transfer & Car Hire</h3>
+        <p>Airport transfer and car rental are already listed. We formalise both into a pre-bookable service with fixed pricing confirmed at reservation — removing friction and increasing guest confidence before arrival. This generates consistent add-on revenue on every booking and is particularly valuable for first-time Gambia visitors who are uncertain about local logistics.</p>
+        <div class="upgrade-uplift">Add-on revenue: +£20–£39/booking · Improves booking conversion</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARKETING -->
+<section class="marketing-bg" id="marketing">
+  <div class="container">
+    <div class="section-number">05 — Marketing & Occupancy Strategy</div>
+    <h2>Maximum Exposure.<br><em>Maximum Rate.</em></h2>
+    <p class="lead">Our approach combines multi-channel distribution with a content-driven social strategy, targeted outreach to the British and European winter sun market, and a direct booking engine to reduce OTA commission and grow net income year on year.</p>
+
+    <h3 class="section-h3" style="margin-top:2.5rem; color:var(--navy);">Channel Distribution</h3>
+    <div class="channel-grid">
+      <div class="channel">
+        <div class="channel-name">Airbnb</div>
+        <div class="channel-pct">35%</div>
+        <div class="channel-note">Primary channel. Superhost target within season 1.</div>
+      </div>
+      <div class="channel">
+        <div class="channel-name">Booking.com</div>
+        <div class="channel-pct">30%</div>
+        <div class="channel-note">Existing presence. European and repeat Gambia visitors.</div>
+      </div>
+      <div class="channel">
+        <div class="channel-name">Direct</div>
+        <div class="channel-pct">20%</div>
+        <div class="channel-note">Zero commission. Returning guests and referrals.</div>
+      </div>
+      <div class="channel">
+        <div class="channel-name">VRBO</div>
+        <div class="channel-pct">10%</div>
+        <div class="channel-note">UK and Scandinavian family market.</div>
+      </div>
+      <div class="channel">
+        <div class="channel-name">Specialists</div>
+        <div class="channel-pct">5%</div>
+        <div class="channel-note">Africa travel specialists and Gambia tour operators.</div>
+      </div>
+    </div>
+
+    <h3 class="section-h3" style="margin-top:3rem; color:var(--navy);">Our Techniques to Boost Occupancy & Rate</h3>
+    <div class="strategy-grid">
+      <div class="strategy-card">
+        <h3>Dynamic Pricing</h3>
+        <ul>
+          <li>Daily rate adjustments using PriceLabs, calibrated to live Gambia market data</li>
+          <li>UK, German, and Scandinavian school term calendars mapped and priced ahead</li>
+          <li>Gambian public holidays and local events priced into the calendar in advance</li>
+          <li>Controlled last-minute discounts within 10-day window to fill gaps without undermining the base rate</li>
+          <li>Minimum 3-night stays off-peak, 5-night in high season to protect yield and reduce turnovers</li>
+        </ul>
+      </div>
+      <div class="strategy-card">
+        <h3>Listing Optimisation</h3>
+        <ul>
+          <li>Professional photography — golden hour, courtyard, garden, and lifestyle shots styled for conversion</li>
+          <li>A/B tested listing titles targeting the most searched terms for Gambia villas</li>
+          <li>Keyword-rich descriptions optimised for Airbnb and Booking.com search algorithms</li>
+          <li>Rapid review generation strategy in the first 60 days to build ranking velocity</li>
+          <li>Instant book enabled with pre-screening questions to maximise conversion rate</li>
+        </ul>
+      </div>
+      <div class="strategy-card">
+        <h3>Social Media & Content</h3>
+        <ul>
+          <li>Dedicated Instagram account for The White House No.1 — targeting UK Gambia travel community</li>
+          <li>Monthly content calendar featuring the property, local culture, food, and beaches</li>
+          <li>Collaboration with Gambia travel influencers for hosted stays in low season</li>
+          <li>Facebook group and page targeting British expat and Gambia repeat visitor communities</li>
+          <li>Guest-generated content strategy built into the in-stay welcome pack</li>
+        </ul>
+      </div>
+      <div class="strategy-card">
+        <h3>Direct Booking Growth</h3>
+        <ul>
+          <li>Branded direct booking website live within 30 days — zero commission on all direct bookings</li>
+          <li>Post-stay email offering returning guests a 10% direct booking discount</li>
+          <li>WhatsApp enquiry channel for Gambia repeat visitors who prefer direct contact</li>
+          <li>Referral programme for guests who recommend the property to friends or family</li>
+          <li>Partnership outreach to UK-based Gambia travel agents and tour operators</li>
+        </ul>
+      </div>
+      <div class="strategy-card">
+        <h3>Guest Experience</h3>
+        <ul>
+          <li>Premium welcome on every arrival — champagne, fruit, and a handwritten card</li>
+          <li>Pre-arrival local recommendations pack — restaurants, beaches, tours, and transport</li>
+          <li>Concierge service — we arrange excursions, private chefs, beauty appointments on request</li>
+          <li>Post-stay review prompt sequence to maximise 5-star review volume across all channels</li>
+          <li>Proactive public responses to all reviews to strengthen listing credibility</li>
+        </ul>
+      </div>
+      <div class="strategy-card">
+        <h3>Target Guest Segments</h3>
+        <ul>
+          <li>British winter sun seekers — couples and small families, 7–14 night stays, Oct–Mar</li>
+          <li>Gambia diaspora visiting family — frequently prefer villa privacy over hotels</li>
+          <li>Wellness and retreat travellers — attracted by the existing beauty services offering</li>
+          <li>Solo female travellers — a growing segment for safe, welcoming Gambian accommodation</li>
+          <li>Digital nomads in low season — attracted by WiFi, kitchen, and long-stay discounts</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEES -->
+<section class="fees-bg" id="fees">
+  <div class="container" style="text-align:center">
+    <div class="section-number" style="justify-content:center">07 — Fees & Next Steps</div>
+    <h2>Simple. Transparent.<br><em>Performance-Led.</em></h2>
+    <p class="lead" style="margin:1.5rem auto; text-align:center">One fee. No hidden charges. No onboarding cost. We succeed when you succeed — our income is directly tied to the revenue we generate for you.</p>
+
+    <div class="fee-box">
+      <div class="fee-pct">20%</div>
+      <div class="fee-label">Of gross booking revenue. Everything included.</div>
+      <div class="fee-detail">No separate charges for photography, listing setup, housekeeping coordination, maintenance calls, or guest communications. One percentage. Everything covered.</div>
+      <ul class="fee-list">
+        <li>Professional photography &amp; listing creation</li>
+        <li>Multi-channel distribution &amp; management</li>
+        <li>Dynamic pricing optimisation (daily)</li>
+        <li>24/7 guest communications</li>
+        <li>Check-in / check-out management</li>
+        <li>Housekeeping scheduling &amp; quality control</li>
+        <li>Maintenance coordination</li>
+        <li>Damage protection &amp; deposit management</li>
+        <li>Direct booking website creation</li>
+        <li>Monthly owner reporting &amp; payments</li>
+        <li>Social media management — Instagram &amp; Facebook</li>
+      </ul>
+    </div>
+
+    <h3 class="section-h3" style="margin:4rem 0 0.5rem; color:var(--charcoal);">If You Say Yes Today</h3>
+    <div class="onboard-steps">
+      <div class="onboard-step">
+        <div class="step-num">1</div>
+        <div class="step-title">Agreement Signed</div>
+        <div class="step-body">Management agreement countersigned within 48 hours. Onboarding begins immediately.</div>
+      </div>
+      <div class="onboard-step">
+        <div class="step-num">2</div>
+        <div class="step-title">Photography & Listings</div>
+        <div class="step-body">Photographer booked within 2 weeks. All listings live across all channels within 30 days.</div>
+      </div>
+      <div class="onboard-step">
+        <div class="step-num">3</div>
+        <div class="step-title">Pricing Activated</div>
+        <div class="step-body">Dynamic pricing live from day one. Calendar optimised for the next 12 months immediately.</div>
+      </div>
+      <div class="onboard-step">
+        <div class="step-num">4</div>
+        <div class="step-title">First Booking</div>
+        <div class="step-body">You receive notification via the owner portal. Your operational involvement ends here.</div>
+      </div>
+      <div class="onboard-step">
+        <div class="step-num">5</div>
+        <div class="step-title">First Payment</div>
+        <div class="step-body">Revenue paid to your nominated account on the 5th of each month, fully itemised.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-section">
+  <div class="container">
+    <h2>Ready to Unlock<br><em>The White House's</em> True Value?</h2>
+    <p>This proposal is built on real market data and an honest assessment of what The White House No.1 can achieve under professional management. The opportunity is clear. The only question is when you're ready to start.</p>
+    <a class="cta-btn" href="mailto:jontai@solariliving.co.uk">Start the Conversation</a>
+    <div class="footer-note">
+      Jontai Plummer — <a href="tel:+447957918446">+44 7957 918 446</a> · jontai@solariliving.co.uk · solariliving.co.uk<br>
+      Solari Living — Premium STR Management · Peterborough &amp; The Gambia<br>
+      Confidential proposal prepared for The White House No.1, Brufut, The Gambia · June 2026
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
